@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luana Anastácio · Operações financeiras e administrativas</title>
+<meta name="description" content="Site pessoal de Luana Anastácio — operações financeiras e administrativas no terceiro setor socioambiental, com foco em ESG e finanças sustentáveis. Publicações, experiência, projetos e voluntariado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f1e8; --paper:#fffdf8; --ink:#2b2824; --soft:#5a6b63;
+    --faint:#7a847d; --green:#1f3d33; --link:#1f6b50; --line:#c3cec7;
+    --rule:#e6e0d2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto;padding:0 22px}
+  a{color:var(--link)}
+
+  /* HERO */
+  header.hero{text-align:center;padding:64px 22px 30px}
+  .nm{font-family:'Cormorant',serif;font-weight:600;font-size:60px;line-height:1;color:var(--green);letter-spacing:.5px}
+  .role{font-size:15.5px;color:var(--soft);margin-top:14px;letter-spacing:.2px;max-width:600px;margin:14px auto 0}
+  .ct{font-size:14px;color:var(--faint);margin-top:20px;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;align-items:center}
+  .ct a{color:var(--link);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .15s}
+  .ct a:hover{border-bottom-color:var(--link)}
+  .ct .dot{color:var(--line)}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(244,241,232,.92);backdrop-filter:blur(6px);border-top:1px dotted var(--line);border-bottom:1px dotted var(--line)}
+  .navin{max-width:820px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 4px;padding:10px 12px}
+  .tab{appearance:none;background:none;border:none;cursor:pointer;font-family:'Inter',sans-serif;font-size:13.5px;color:var(--soft);padding:7px 14px;border-radius:20px;letter-spacing:.2px;transition:all .15s}
+  .tab:hover{color:var(--green)}
+  .tab.on{background:var(--green);color:#f4efe2}
+
+  /* PANELS */
+  main{padding:14px 0 10px;min-height:48vh}
+  .panel{display:none;animation:fade .3s ease}
+  .panel.on{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .ptitle{font-family:'Cormorant',serif;font-weight:600;font-size:34px;color:var(--green);text-align:center;margin:26px 0 6px}
+  .pintro{text-align:center;color:var(--soft);font-size:15px;max-width:560px;margin:0 auto 26px}
+
+  /* CARDS / ITEMS */
+  .item{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:20px 22px;margin-bottom:16px}
+  .item h3{font-size:17px;color:#262320;font-weight:600}
+  .imeta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:3px;align-items:baseline;margin:2px 0 4px}
+  .io{color:var(--soft);font-style:italic;font-size:14px}
+  .id{font-size:12.5px;color:var(--faint);white-space:nowrap}
+  ul{list-style:none;margin-top:6px}
+  li{position:relative;padding-left:16px;margin-bottom:5px;font-size:14.5px;color:#3a3833;line-height:1.55}
+  li::before{content:"–";position:absolute;left:0;color:var(--green)}
+  .tagrow{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+  .chip{font-size:11.5px;color:var(--link);background:#e9f1ec;border-radius:20px;padding:3px 10px}
+  p.body{font-size:15px;color:#3a3833;line-height:1.7;margin-top:6px}
+
+  /* BLOG */
+  .post{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:22px 24px;margin-bottom:16px}
+  .post .pt{font-family:'Cormorant',serif;font-size:25px;font-weight:600;color:var(--green);line-height:1.15}
+  .post .pd{font-size:12.5px;color:var(--faint);margin:4px 0 10px;text-transform:uppercase;letter-spacing:.5px}
+  .post p{font-size:15px;color:#3a3833;line-height:1.75;margin-bottom:10px}
+  .note{background:#eef3ef;border-radius:11px;padding:12px 15px;font-size:13px;color:var(--soft);margin-bottom:18px;line-height:1.55}
+
+  /* FORMACAO grids */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .et{font-weight:600;font-size:15px;color:#262320}
+  .es{font-size:13px;color:var(--faint);margin-bottom:11px}
+  .es:last-child{margin-bottom:0}
+  .mini{font-family:'Cormorant',serif;font-size:18px;font-weight:600;color:var(--green);margin:0 0 6px}
+  .mini.mt{margin-top:16px}
+  .sk{font-size:15px;color:#3a3833;line-height:1.85}
+
+  footer{text-align:center;padding:34px 22px 50px;color:var(--faint);font-size:13.5px;border-top:1px dotted var(--line);margin-top:20px}
+  footer a{text-decoration:none}
+
+  @media(max-width:640px){
+    .nm{font-size:44px}
+    header.hero{padding:46px 18px 24px}
+    .grid2{grid-template-columns:1fr}
+    .imeta{flex-direction:column;gap:1px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1 class="nm">Luana Anastácio</h1>
+    <div class="role">Operações financeiras e administrativas no terceiro setor socioambiental · ESG e finanças sustentáveis · cursando Ciências Contábeis</div>
+    <div class="ct">
+      <a href="https://www.linkedin.com/in/luanaelenoliveira" target="_blank">in/luanaelenoliveira</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="navin">
+    <button class="tab on" data-p="inicio">Início</button>
+    <button class="tab" data-p="publicacoes">Publicações</button>
+    <button class="tab" data-p="experiencia">Experiência</button>
+    <button class="tab" data-p="sobre">Sobre</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- INICIO -->
+  <section class="panel on" id="inicio">
+    <div class="ptitle">Prazer, sou a Lu</div>
+    <p class="pintro">Um pouco de quem eu sou e do que faço.</p>
+    <div class="item">
+      <p class="body">Trabalho com operações financeiras e administrativas em uma organização da sociedade civil socioambiental. No dia a dia processo pagamentos, confiro notas fiscais e contratos, controlo despesas, faço conciliação e apoio a prestação de contas a editais e financiadores, mantendo as planilhas de controle organizadas e atualizadas. Tenho perfil analítico, com base em estatística, e me movo bem entre o rigor dos números e a missão de quem trabalha por um mundo mais justo e sustentável.</p>
+      <p class="body">Sou a primeira mulher da minha família a se formar em uma universidade federal. Minha gente vem do interior, da agricultura familiar, e carrego isso como ponto de partida. Meu objetivo é ser referência na gestão financeira de organizações de impacto, unindo contabilidade, dados e propósito ambiental.</p>
+      <div class="tagrow">
+        <span class="chip">Finanças do terceiro setor</span>
+        <span class="chip">ESG e finanças sustentáveis</span>
+        <span class="chip">Prestação de contas</span>
+        <span class="chip">Análise de dados</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICACOES -->
+  <section class="panel" id="publicacoes">
+    <div class="ptitle">Publicações</div>
+    <p class="pintro">Textos sobre finanças do terceiro setor, sustentabilidade e o que aprendo no caminho.</p>
+    <div class="item">
+      <h3>Capítulo no e-book “Sustentabilidade como Cultura Organizacional”</h3>
+      <div class="io">Coleção Educação Ambiental Corporativa · j-Book 1</div>
+      <p class="body">Escrevi um capítulo sobre finanças sustentáveis para uma coletânea de educação ambiental corporativa, em colaboração com a Jussara Ribeiro, minha mentora no programa Fridas, no encontro entre meio ambiente e finanças.</p>
+      <p class="body" style="margin-top:8px"><a href="https://www.jcriacoes.com.br/_files/ugd/2f258d_61ee88ab981e49a884fe2596a918152b.pdf" target="_blank">Ler o e-book ↗</a></p>
+    </div>
+    <p class="pintro" style="margin-top:2px">Em breve, novos textos por aqui.</p>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <section class="panel" id="experiencia">
+    <div class="ptitle">Experiência</div>
+    <p class="pintro">Onde já trabalhei e o que fiz em cada lugar.</p>
+    <div class="item">
+      <div class="imeta"><h3>Estagiária em Operações (Financeiro e Administrativo)</h3><span class="id">jul 2025 – atual</span></div>
+      <div class="io">Instituto Amazônia de Pé · organização da sociedade civil</div>
+      <ul>
+        <li>Processo os pagamentos mensais (reembolsos, adiantamentos e repasses a bolsistas), conferindo notas fiscais, recibos e contratos antes da aprovação.</li>
+        <li>Lanço e controlo as despesas no sistema de orçamento e faço a melhoria contínua das planilhas de controle.</li>
+        <li>Apoio a prestação de contas a editais e financiadores (iCS, Fundação Heinrich Böll, Our Kids Climate, UMIF, entre outros), organizando a documentação para auditorias e relatórios.</li>
+        <li>Faço a conciliação e o acompanhamento financeiro, identificando pendências e divergências de pagamentos.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="imeta"><h3>Estágio Financeiro</h3><span class="id">fev – jul 2025</span></div>
+      <div class="io">Decole Assessoria Contábil · assessoria contábil</div>
+      <ul>
+        <li>Atendimento direto a clientes (firmas de advocacia e MEI), com comunicação, organização documental e atenção a prazos.</li>
+        <li>Emissão de NF-e e DAS, controle financeiro mensal, conciliação bancária e monitoramento de inadimplência.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="imeta"><h3>Jovem Aprendiz · Administrativo</h3><span class="id">fev 2020 – mai 2021</span></div>
+      <div class="io">RIOgaleão (Aeroporto Tom Jobim) · Comunicação e Marketing</div>
+      <ul>
+        <li>Boletins de medição, abertura de requisições de serviço e material no sistema SAP HANA e comunicação com fornecedores.</li>
+      </ul>
+    </div>
+
+    <div class="ptitle" style="font-size:26px;margin-top:34px">Voluntariado</div>
+    <div class="item">
+      <h3>Mapeamento territorial com QGIS</h3>
+      <div class="io">TETO Brasil</div>
+      <p class="body">Trabalho voluntário de mapeamento territorial com QGIS, apoiando o diagnóstico de comunidades em situação de vulnerabilidade.</p>
+    </div>
+    <div class="item">
+      <h3>Voluntária socioambiental</h3>
+      <div class="io">Movimento Baía Viva · associação socioambiental, cultural e pluriétnica</div>
+      <p class="body">Atuação voluntária em projetos socioambientais, da elaboração e execução ao acompanhamento, com interesse especial na interseção entre meio ambiente e finanças.</p>
+    </div>
+    <div class="item">
+      <h3>Educação ambiental e divulgação científica</h3>
+      <div class="io">Instagram · revista de biologia (USP)</div>
+      <p class="body">Produção de conteúdo de educação ambiental nas redes e voluntariado na produção e divulgação de uma revista de biologia, aproximando ciência e público.</p>
+    </div>
+
+    <div class="ptitle" style="font-size:26px;margin-top:34px">Formação</div>
+    <div class="item">
+      <div class="grid2">
+        <div>
+          <div class="et">Bacharelado em Ciências Contábeis <span style="color:var(--faint);font-weight:400;font-size:12px">(em curso)</span></div>
+          <div class="es">Universidade Veiga de Almeida · desde 2025</div>
+          <div class="et">Bacharelado em Ciências Ambientais</div>
+          <div class="es">UNIRIO · 2018–2024</div>
+        </div>
+        <div>
+          <div class="mini">Certificações</div>
+          <div class="es">Dicas Rápidas do Excel · Fundamentos do Lean Seis Sigma</div>
+          <div class="mini mt">Cursos e mentorias</div>
+          <div class="es">Financial Management Essentials (NonprofitReady, em andamento) · Mentoria Joule (2026) · Mentoria Fridas (2026)</div>
+          <div class="mini mt">Idiomas</div>
+          <div class="es">Português (nativo) · Inglês (fluente) · Espanhol (básico) · Francês e Italiano (elementar)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="panel" id="sobre">
+    <div class="ptitle">Sobre mim</div>
+    <p class="pintro">De onde venho e o que me interessa.</p>
+    <div class="item">
+      <p class="body">Sou carioca, mas me identifico muito com Minas Gerais, de onde vem a minha família, e com a cultura e a força do interior. Primeira mulher da minha família a se formar em uma universidade federal, tenho raízes na agricultura familiar e trago isso para o jeito como trabalho: pé no chão e olho no coletivo.</p>
+      <div class="tagrow" style="margin-top:4px">
+        <span class="chip">Sustentabilidade e Amazônia</span>
+        <span class="chip">Meio ambiente + finanças</span>
+        <span class="chip">Cultura afro-brasileira</span>
+        <span class="chip">Cultura mineira</span>
+        <span class="chip">Análise de dados</span>
+        <span class="chip">Idiomas</span>
+        <span class="chip">Fotografia</span>
+      </div>
+    </div>
+    <div class="item">
+      <h3>No que estou de olho agora</h3>
+      <ul>
+        <li>Firmar o espanhol, com treino regular e metas de formação.</li>
+        <li>Escrever mais sobre finanças do terceiro setor, aqui no blog.</li>
+        <li>Me aprofundar em ESG, finanças sustentáveis e ecoinovação.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Vamos conversar? <a href="https://www.linkedin.com/in/luanaelenoliveira" target="_blank">Me chama no LinkedIn</a>
+</footer>
+
+<script>
+  const tabs = document.querySelectorAll('.tab');
+  const panels = document.querySelectorAll('.panel');
+  tabs.forEach(t=>t.addEventListener('click',()=>{
+    tabs.forEach(x=>x.classList.remove('on'));
+    panels.forEach(p=>p.classList.remove('on'));
+    t.classList.add('on');
+    document.getElementById(t.dataset.p).classList.add('on');
+    window.scrollTo({top:0,behavior:'smooth'});
+  }));
+</script>
+
+</body>
+</html>
