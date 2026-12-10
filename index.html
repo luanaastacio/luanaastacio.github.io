@@ -57,6 +57,23 @@
   .chip{font-size:11.5px;color:var(--link);background:#e9f1ec;border-radius:20px;padding:3px 10px}
   p.body{font-size:15px;color:#3a3833;line-height:1.7;margin-top:6px}
 
+  /* PUBLICACAO EXPANSIVEL */
+  details.pub{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:20px 22px;margin-bottom:16px}
+  details.pub summary{list-style:none;cursor:pointer;outline:none}
+  details.pub summary::-webkit-details-marker{display:none}
+  details.pub summary h3{font-size:17px;color:#262320;font-weight:600}
+  details.pub .io{margin-top:3px}
+  details.pub .resumo{font-size:15px;color:#3a3833;line-height:1.7;margin-top:9px}
+  details.pub .more{display:inline-block;margin-top:12px;font-size:13.5px;color:var(--link);font-weight:600}
+  details.pub[open] .more{display:none}
+  details.pub .full{margin-top:16px;border-top:1px dotted var(--line);padding-top:16px}
+  details.pub .full p{font-size:15px;color:#3a3833;line-height:1.75;margin-bottom:13px}
+  details.pub .full ol{list-style:none;counter-reset:dica;margin:4px 0 13px;padding:0}
+  details.pub .full ol li{position:relative;padding-left:0;margin-bottom:14px;font-size:15px;color:#3a3833;line-height:1.7}
+  details.pub .full ol li::before{content:none}
+  details.pub .full ol li strong{display:block;color:var(--green);font-weight:600;margin-bottom:3px}
+  details.pub .full .fonte{font-size:13.5px;color:var(--faint);font-style:italic;margin-top:4px}
+
   /* BLOG */
   .post{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:22px 24px;margin-bottom:16px}
   .post .pt{font-family:'Cormorant',serif;font-size:25px;font-weight:600;color:var(--green);line-height:1.15}
@@ -99,7 +116,7 @@
 <nav>
   <div class="navin">
     <button class="tab on" data-p="inicio">Início</button>
-    <button class="tab" data-p="publicacoes">Publicações</button>
+    <button class="tab" data-p="publicacoes">minhas ideias :)</button>
     <button class="tab" data-p="experiencia">Experiência</button>
     <button class="tab" data-p="sobre">Sobre</button>
   </div>
@@ -125,7 +142,7 @@
 
   <!-- PUBLICACOES -->
   <section class="panel" id="publicacoes">
-    <div class="ptitle">Publicações</div>
+    <div class="ptitle">minhas ideias :)</div>
     <p class="pintro">Textos sobre finanças do terceiro setor, sustentabilidade e o que aprendo no caminho.</p>
     <div class="item">
       <h3>Capítulo no e-book “Sustentabilidade como Cultura Organizacional”</h3>
@@ -133,7 +150,50 @@
       <p class="body">Escrevi um capítulo sobre finanças sustentáveis para uma coletânea de educação ambiental corporativa, em colaboração com a Jussara Ribeiro, minha mentora no programa Fridas, no encontro entre meio ambiente e finanças.</p>
       <p class="body" style="margin-top:8px"><a href="https://www.jcriacoes.com.br/_files/ugd/2f258d_61ee88ab981e49a884fe2596a918152b.pdf" target="_blank">Ler o e-book ↗</a></p>
     </div>
-    <p class="pintro" style="margin-top:2px">Em breve, novos textos por aqui.</p>
+    <details class="pub">
+      <summary>
+        <h3>Por que toda organização social precisa de alguém que ama planilhas</h3>
+        <div class="io">Medium · set 2026 · 4 min de leitura</div>
+        <p class="resumo">Do primeiro contato perdida com o Excel a usar planilha até na vida pessoal, reúno seis dicas práticas para manter os dados organizados numa organização social, onde uma planilha bem-feita é o que garante que cada real seja rastreável e que o dinheiro chegue onde precisa chegar.</p>
+        <span class="more">Ler o texto completo ↓</span>
+      </summary>
+      <div class="full">
+        <p>Mais uma vez, volto ao meu primeiro trabalho. Como um breve lampejo de memória, lembro de quando abri o Excel pela primeira vez. Meu primeiro chefe tinha me pedido para organizar os boletins de medição para acompanhamento, e eu, olhando para todas aquelas funcionalidades, fiquei completamente perdida.</p>
+        <p>Corta para hoje: eu uso planilha para organizar até a minha vida pessoal.</p>
+        <p>No mundo corporativo, a regra é clara: organização é lei. Não me considero mestre no assunto, mas estou sempre tentando me aprimorar, inclusive em benefício da minha vida privada. E ao longo do caminho, trouxe uma coisa da minha formação em Ciências Ambientais que mudou meu jeito de lidar com planilhas: um olhar de quem estuda dados.</p>
+        <p>Porque é isso que uma planilha é, no fundo: um monte de dados esperando para fazer sentido. E dado tem características próprias. Quando você entende a natureza de cada informação, você consegue organizá-la de um jeito que faz os números falarem. Foi assim que parei de “jogar coisa na célula” e comecei a estruturar de verdade.</p>
+        <p>Seguem 6 dicas de como manter sua planilha organizada, pour moi:</p>
+        <ol>
+          <li><strong>1. Entenda a natureza de cada dado antes de digitar</strong>Antes de sair preenchendo, olhe para o que você tem em mãos. Um valor pago é um número (dá para somar, tirar média). Uma data de vencimento é temporal (dá para ordenar no tempo). Um fornecedor ou um financiador é uma categoria (dá para agrupar). Parece óbvio, mas é aqui que quase todo mundo erra: trata tudo como “texto numa célula”. Quando você reconhece o tipo de cada dado, a organização se resolve quase sozinha.</li>
+          <li><strong>2. Classifique: uma coluna para cada característica</strong>Depois de entender os dados, separe cada característica na sua própria coluna. Data numa coluna, valor em outra, categoria em outra, projeto em outra. Nada de “R$ 500 — aluguel — maio” tudo junto numa célula só. Quanto mais você separa, mais você consegue filtrar, somar e analisar depois. Uma boa planilha se constrói coluna por coluna, cada uma com um só tipo de informação.</li>
+          <li><strong>3. Aglomere o que é semelhante</strong>Com os dados bem classificados, agrupe o que conversa entre si. Todas as despesas de um mesmo financiador, de uma mesma categoria, de um mesmo mês. É aqui que a planilha deixa de ser uma lista e vira uma ferramenta de análise, porque você começa a enxergar padrões: quanto foi gasto com o quê, para quem, quando. Filtros e tabelas dinâmicas são suas melhores amigas nessa hora.</li>
+          <li><strong>4. Padronize para não se perder</strong>Escolha um padrão e seja fiel a ele. Data sempre no mesmo formato, nomes escritos sempre do mesmo jeito, categorias com nomenclatura fixa. “Correios”, “correio” e “CORREIOS” viram três coisas diferentes para a planilha, mesmo sendo a mesma para você. Padrão é o que garante que, lá na frente, os agrupamentos e as somas funcionem de verdade.</li>
+          <li><strong>5. Cuidado com os espaços vazios depois das palavras</strong>Essa é a dica que eu queria ter recebido antes de perder horas da minha vida. Um espaço invisível depois de uma palavra (“Correios ” em vez de “Correios”) é suficiente para a planilha entender que são dois valores diferentes. E o pior: você não vê. Quando for puxar uma fórmula para um painel central depois, ela simplesmente não vai bater, e você vai passar um tempo enorme tentando entender o que há de errado, quando o problema é só um espacinho fantasma (me acontece com mais frequência do que vocês imaginam). A boa notícia é que dá para resolver rápido. No Google Sheets, é só ir em Dados > Limpeza de dados > Cortar espaços em branco, que a própria planilha remove esses espaços sobrando de uma vez. No Excel, a função =ARRUMAR() faz o mesmo trabalho. Fica o aviso e a solução.</li>
+          <li><strong>6. Deixe os dados falarem visualmente</strong>Por último, use cor e formatação a favor da leitura, não da decoração. Uma cor para o que está pendente, outra para o que foi pago. Um destaque para o que precisa de atenção. O objetivo é bater o olho e entender, sem precisar ler célula por célula. Uma planilha bem organizada se explica sozinha.</li>
+        </ol>
+        <p>No fim das contas, planilha organizada não é frescura nem perfeccionismo. Numa organização social, é o que garante que cada real seja rastreável, que cada financiador tenha suas contas prestadas com clareza, e que o dinheiro chegue onde precisa chegar. Por trás de todo projeto que dá certo, quase sempre tem alguém que ama uma planilha bem-feita cuidando dos bastidores.</p>
+        <p>E olha, não tem problema nenhum ainda estar aprendendo. Eu estou. O importante é entender que, quando você organiza os dados com cuidado, você não está só arrumando células, está fazendo a organização funcionar por dentro.</p>
+      </div>
+    </details>
+    <details class="pub">
+      <summary>
+        <h3>De Ciências Ambientais a finanças: por que quem cuida da natureza precisa entender de dinheiro</h3>
+        <div class="io">Medium · set 2026 · 2 min de leitura</div>
+        <p class="resumo">A virada das Ciências Ambientais para as finanças, e por que propósito sem gestão financeira não sai do papel. Cuidar da natureza e entender de dinheiro não como mundos opostos, mas como dois lados da mesma luta.</p>
+        <span class="more">Ler o texto completo ↓</span>
+      </summary>
+      <div class="full">
+        <p>Quando entrei na faculdade de Ciências Ambientais, meu sonho era trabalhar com pesquisa na área de meio ambiente. Eu queria poder contribuir com soluções concretas para os desafios ambientais que via ao meu redor. Mas logo no 3º semestre, passei no programa de jovem aprendiz da RIOgaleão, onde fiquei responsável pelas requisições de compras do setor de comunicação e marketing. De primeira, essa divergência de áreas deu um nó na minha cabeça. Não sabia como linkar os dois mundos.</p>
+        <p>O nó apertava toda vez que eu pensava: “Minha experiência de trabalho não tem nada a ver com minha área de formação”. Gostava muito do meu trabalho, mas também gostava muito do propósito que a faculdade me trazia. Parecia que eu estava vivendo duas vidas paralelas que nunca se cruzariam.</p>
+        <p>Até que um dia, numa conversa no aeroporto, descobri algo que começou a juntar as peças: os “selos” que a empresa obtém ao seguir normas ambientais. Aquilo abriu meus olhos pra importância de “seguir as leis” ambientais não só por obrigação, mas por benefício. No aeroporto, essas normas podiam acarretar em multas, viabilização de crédito, liberação de financiamentos e até na imagem da empresa perante os clientes. Foi meu primeiro vislumbre de como sustentabilidade e finanças andam juntas.</p>
+        <p>Hoje, trabalhando com operações financeiras na Amazônia de Pé, vejo isso na prática o tempo todo. Meu trabalho é garantir que os recursos chegam para quem está na ponta executando os projetos de conservação. Cada nota fiscal que processo, cada prestação de contas que preparo, é o que permite que o dinheiro chegue onde precisa chegar para o meio ambiente ser protegido. Sem essa parte financeira, nada acontece.</p>
+        <p>Algo que tenho trazido das Ciências Ambientais para as finanças é o uso da metodologia científica para organizar planilhas e relatórios. Assim como num estudo científico, busco sempre testar hipóteses, validar dados, documentar processos e comunicar resultados de forma clara. Essa ponte entre o rigor da ciência e a prática financeira tem sido um grande diferencial no meu trabalho.</p>
+        <p>Olhando pra trás, acho que o maior desafio de quem quer unir propósito e finanças é que as oportunidades que combinam as duas coisas ainda são raras. É muito mais fácil encontrar uma vaga de finanças sem propósito, ou uma vaga de propósito sem solidez financeira. Juntar os dois mundos exige persistência e criatividade.</p>
+        <p>Mas o que aprendi nessa jornada até aqui é que não adianta ter um propósito lindo se você não souber sustentá-lo financeiramente. Porque sem dinheiro, sem uma gestão financeira competente, o propósito não sai do papel. Cada real bem gasto e bem contabilizado é um real que gera impacto real no mundo.</p>
+        <p>No fim das contas, cuidar da natureza e entender de dinheiro não são mundos opostos. São dois lados da mesma luta. E estou animada pra ver aonde essa intersecção me leva daqui pra frente.</p>
+        <p class="fonte">Luana Anastácio é formada em Ciências Ambientais pela UNIRIO, cursando Ciências Contábeis na UVA, e atua com operações financeiras na Amazônia de Pé, organização que defende florestas públicas da Amazônia.</p>
+      </div>
+    </details>
   </section>
 
   <!-- EXPERIENCIA -->
